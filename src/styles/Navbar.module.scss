@@ -1,0 +1,398 @@
+.mainContainer {
+  position: relative;
+  margin-left: 69px;
+
+  @media (max-width: 768px) {
+    margin-left: 20px;
+  }
+
+  @media (max-width: 480px) {
+    margin-left: 10px;
+  }
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 999;
+  margin-left: 80px;
+  margin-top: 20px;
+
+  @media (max-width: 1024px) {
+    margin-left: 40px;
+    width: 95%;
+  }
+
+  @media (max-width: 768px) {
+    margin-left: 20px;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  @media (max-width: 480px) {
+    margin-left: 10px;
+    margin-top: 10px;
+  }
+}
+
+.enquireWrapper {
+  gap: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.enquireButton {
+  border: 1.5px solid #fff;
+  background: transparent;
+  text-transform: uppercase;
+  color: #000;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+
+  &:hover {
+    color: #b58c1b;
+  }
+
+  @media (max-width: 768px) {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgb(255, 255, 255);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  transition: transform 0.3s ease-in-out;
+}
+
+.hidden {
+  transform: translateY(-100%);
+}
+
+.visible {
+  transform: translateY(0);
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo img {
+  width: 150px;
+}
+.actionBox {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #333;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  gap: 10px;
+}
+
+.enquireText {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: 0.3s ease;
+  font-family: "Lato", sans-serif;
+  text-transform: uppercase;
+}
+
+.enquireText:hover {
+  color: #b58c1b;
+}
+
+.divider {
+  font-size: 16px;
+  color: #333;
+}
+.menuContent {
+  height: inherit;
+}
+.menuToggle {
+  background: transparent;
+  border: none;
+  color: #333;
+  font-size: 17px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.menuToggle:hover {
+  color: #b58c1b;
+}
+/* Modal Background */
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  //   height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Modal Content */
+.overlayContent {
+  background: white;
+  padding: 20px;
+  width: 70%;
+  max-width: 100%;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease-in-out;
+  overflow-y: auto;
+}
+
+/* Close Button */
+.closeButton {
+  color: #ffff;
+  position: absolute;
+  top: 31px;
+  right: 40px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.menuIcon {
+  margin-left: 8px;
+  font-size: 20px;
+}
+
+.menuButton {
+  border: 1.5px solid #333;
+  background: transparent;
+  color: #333;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: 0.3s ease;
+
+  &:hover {
+    color: #b58c1b;
+  }
+}
+
+.menuIcon {
+  margin-left: 10px;
+  font-size: 20px;
+}
+
+.menu {
+  position: fixed;
+  right: 15px;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 100vh;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  z-index: 999;
+  transform: translateY(-10px);
+  transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out,
+    transform 0.3s ease-in-out;
+}
+.menuImage {
+  Image {
+    color: transparent;
+    width: 100%;
+    height: inherit;
+    /* max-height: 100vh; */
+    object-fit: cover;
+  }
+}
+.showMenu {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.expandedMenu {
+  height: 525px;
+}
+
+.productsView {
+  text-align: left;
+  width: 100%;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.productTitle {
+  color: #0066cc;
+  font-size: 26px;
+  margin-bottom: -10px;
+  padding: 9px;
+}
+
+.productList .productList li {
+  font-size: 26px;
+  font-weight: 400;
+  margin: 10px 0;
+  cursor: pointer;
+  color: black;
+}
+
+.productList li:hover {
+  color: #b58c1b;
+}
+
+.menuItem {
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menuItem:hover {
+  color: #b58c1b;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  // height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.menu ul li {
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+  font-family: "IvyMode", sans-serif !important;
+  font-size: 26px;
+  font-weight: 400;
+  transition: color 0.3s ease, transform 0.2s ease;
+  color: black;
+  text-decoration: none !important;
+}
+.menu ul li a {
+  color: black;
+  text-decoration: none !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  &:hover {
+    color: #b58c1b;
+  }
+}
+
+.footer {
+  margin-top: 80px;
+  margin-left: -25px;
+  font-size: 12px;
+  color: rgb(0, 0, 0);
+}
+
+.footer p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.socialIcons span {
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+/* Styles for the close button in the modal */
+.closePopup {
+  position: absolute;
+  top: 60px;
+  right: 40px;
+  background-color: transparent;
+  border: none;
+  font-size: 20px; /* You can adjust the font size */
+  color: #000; /* Set the color of the button text */
+  cursor: pointer;
+  z-index: 999; /* Ensure the button stays above other elements */
+}
+
+.closePopup:hover {
+  color: #e6c220; /* Add a hover effect if needed */
+}
+
+@media (max-width: 768px) {
+  .menu {
+    width: 100%;
+    top: 50px;
+    right: 0;
+    border-radius: 0;
+  }
+
+  .menu ul li {
+    padding: 15px;
+  }
+}

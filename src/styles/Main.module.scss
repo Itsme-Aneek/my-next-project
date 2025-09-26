@@ -1,0 +1,198 @@
+.text {
+  font-family: "IvyMode", sans-serif;
+  font-variation-settings: "wght" 400, "ital" 0;
+  margin-top: 110px;
+  font-size: 56px;
+  line-height: 1.1;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContainer {
+  padding: 0px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.enquireWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.enquireButton {
+  border: 1px solid #615252;
+  background: transparent;
+  text-transform: uppercase;
+  color: #000;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  &:hover {
+    color: #404cbd;
+  }
+}
+
+.menuIcon {
+  font-size: 23px;
+  margin-left: 10px;
+}
+.sidetext {
+  padding: 120px;
+}
+
+.textHighlight {
+  color: #1a5178;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: flex-end;
+  // border: 1px solid #ccc;
+  // font-size: 14px;
+  // padding: 10px;
+  // margin-top: 10px;
+  .enquire {
+    display: flex;
+    font-family: "IvyMode", sans-serif;
+    color: rgb(217, 154, 28);
+    font-size: 26px;
+    margin-top: 18px;
+    // width: 9%;
+    // height: 20px;
+  }
+  // input {
+  //   border: none;
+  //   outline: none;
+  //   width: 100%;
+  //   // padding: 5px;
+  // }
+
+  /* Modal backdrop */
+  .modalBackdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    //   height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  /* Modal content */
+  .modalContent {
+    background: white;
+    padding: 20px;
+    width: 70%;
+    max-width: 100%;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.3s ease-in-out;
+    overflow-y: auto;
+  }
+
+  /* Close button inside modal */
+  .closeButton {
+    color: #ffff;
+    position: absolute;
+    top: 31px;
+    right: 40px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .arrowIcon {
+    background-color: transparent;
+    color: #1a5178;
+    cursor: pointer;
+    width: 122%;
+    height: 54px;
+  }
+  .image {
+    padding: 0;
+    overflow-y: auto;
+  }
+}
+.img {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .enquireButton {
+    font-size: 14px;
+    padding: 8px 15px;
+  }
+
+  .enquireOverlay {
+    top: -15px;
+    left: -20px;
+    width: 100px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .inputWrapper {
+    width: 100%;
+  }
+}
+.sidetext {
+  padding: 120px;
+  position: relative; // Default for larger screens
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .mainContainer {
+    position: relative;
+    padding: 0;
+  }
+
+  .sidetext {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 10px;
+    width: 90%;
+  }
+
+  .img {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+}

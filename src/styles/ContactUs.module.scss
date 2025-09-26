@@ -1,0 +1,110 @@
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: auto;
+
+  .backgroundImage {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  //   background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  width: 100%;
+  padding: 30px;
+}
+
+.logo {
+  width: 40%;
+  //   max-width: 150px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  text-align: left;
+  width: 100%;
+  max-width: 415px;
+  background: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(14.5px);
+  -webkit-backdrop-filter: blur(14.5px);
+  border: 1.7px solid #fff;
+  .search {
+    margin-left: -58px;
+  }
+  .input {
+    text-align: left;
+  }
+  .icon {
+    font-size: 35px;
+    padding: 6px;
+    /* margin-right: 18px; */
+    /* width: 51px; */
+    color: #f8f7f7;
+  }
+}
+.box {
+  display: flex;
+  gap: 155px;
+  align-items: center;
+}
+.arrow {
+  background-color: #fff;
+  color: #000;
+  width: 61px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.menuButton {
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: white;
+  padding: 10px 20px;
+  font-size: 14px;
+  margin-left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+
+  &:hover {
+    background: #e68900;
+  }
+}
+
+.contactText {
+  margin-top: 170px;
+
+  h1 {
+    font-family: "IvyMode", sans-serif;
+    font-size: 66px;
+    font-weight: bold;
+  }
+
+  p {
+    font-size: 18px;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}

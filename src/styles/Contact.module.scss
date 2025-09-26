@@ -1,0 +1,236 @@
+.contactPage {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 57px;
+  gap: 20px;
+  background-color: #ffffff;
+}
+
+// Left Section - Contact Form
+.contactForm {
+  flex: 1;
+  max-width: 50%;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #d6d6d6;
+
+  h1 {
+    font-family: "IvyMode", sans-serif;
+    font-size: 2.5rem;
+    color: #2d2d35;
+  }
+
+  p {
+    font-size: 1rem;
+    color: #666;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-bottom: 1px solid #838689;
+      font-size: 1rem;
+    }
+
+    textarea {
+      resize: none;
+    }
+  }
+}
+
+// Privacy Checkbox & Send Button
+.privacyContainer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  .checkboxLabel {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .sendButton {
+    display: flex;
+    align-items: center;
+    background: #1a5178;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+
+    &:hover {
+      background: #002a4f;
+    }
+  }
+}
+
+// Right Section - Map & Contact Info
+.rightSection {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+// Google Map
+.mapContainer {
+  border: 1px solid #d6d6d6;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+}
+
+// Contact Information
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d6d6d6;
+  background: white;
+  padding: 36px;
+  text-align: center;
+
+  p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+    color: #2d2d35;
+    justify-content: center;
+  }
+
+  h5 {
+    color: #7b7b86;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+}
+
+// Social Media
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+
+  .icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 50%;
+    background: #fff;
+    color: #1a5178;
+
+    &:hover {
+      color: #00427f;
+    }
+  }
+}
+
+.contact {
+  margin-right: 30px;
+}
+
+// Responsive Design
+@media (max-width: 1024px) {
+  .contactPage {
+    padding: 40px;
+    gap: 15px;
+  }
+
+  .contactForm,
+  .rightSection {
+    max-width: 48%;
+
+    h1 {
+      font-size: 2rem;
+    }
+  }
+  .sendButton {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contactPage {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    gap: 20px;
+  }
+  .checkboxLabel {
+    font-size: 12px !important;
+  }
+  .contactForm,
+  .rightSection {
+    max-width: 100%;
+
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+  .sendButton {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactPage {
+    padding: 20px;
+    gap: 15px;
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    p {
+      font-size: 12px;
+    }
+  }
+  .checkboxLabel {
+    font-size: 12px !important;
+  }
+  .sendButton {
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+
+  .contactInfo {
+    padding: 20px;
+  }
+
+  .socialIcons {
+    gap: 10px;
+  }
+}

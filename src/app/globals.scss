@@ -1,0 +1,61 @@
+/* @import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--foreground);
+  color: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+:root {
+  overflow-x: hidden;
+}
+
+@import "bootstrap/scss/bootstrap";
+
+.container {
+  text-align: center;
+}
+
+.enquireButton {
+  border: 1px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  &:hover {
+    background: #ffffff;
+    color: #000;
+  }
+}
+@font-face {
+  font-family: "IvyMode";
+  src: url("../../public/assets/ivy-mode/IvyMode-Regular.eot");
+  src: local("Ivy Mode Bold"), local("IvyMode-Bold"),
+    // url("IvyMode-Bold.eot?#iefix") format("embedded-opentype"),
+    url("../../public/assets/ivy-mode/IvyMode-Regular.woff2") format("woff2"),
+    url("../../public/assets/ivy-mode/IvyMode-Regular.woff") format("woff"),
+    url("../../public/assets/ivy-mode/IvyMode-Regular.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}

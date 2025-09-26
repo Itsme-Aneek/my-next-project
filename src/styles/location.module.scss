@@ -1,0 +1,25 @@
+.locationPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 155vh;
+  width: 100%;
+  padding: 100px;
+  // position: relative;
+}
+
+.title {
+  // position: absolute;
+  // top: 10%;
+  font-family: "IvyMode", sans-serif;
+  font-size: 53px;
+  font-weight: bold;
+  padding: 39px 26px;
+}
+
+.map {
+  width: 100%;
+  height: 90vh;
+  border: none;
+}

@@ -1,0 +1,50 @@
+.catalogueContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px;
+  background-color: #e8f0f1;
+  margin-top: 139px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  .imageWrap {
+    position: relative;
+  }
+  .image {
+    position: absolute;
+    z-index: 1;
+    width: 83%;
+    left: 36px;
+    bottom: -75px;
+  }
+
+  h1 {
+    font-family: "IvyMode", sans-serif;
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+    color: #2d2d35;
+    gap: 15px;
+
+    .icon {
+      font-size: 28px;
+      color: #2d2d35;
+      transition: transform 0.3s ease;
+    }
+
+    &:hover .icon {
+      transform: translateX(5px); // Moves icon outward slightly on hover
+    }
+  }
+
+  p {
+    font-size: 16px;
+    color: #2d2d35;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+    gap: 70px;
+  }
+}

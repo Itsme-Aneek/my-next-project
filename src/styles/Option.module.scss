@@ -1,0 +1,86 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.card {
+  position: relative;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.productImage {
+  width: 100%;
+  height: auto;
+}
+
+.Overlay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background: linear-gradient(0deg, rgb(46, 46, 46) 0%, rgba(255, 255, 255, 0));
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  transition: background 0.3s ease;
+
+  h3 {
+    font-family: "IvyMode", sans-serif;
+    color: #ffffff;
+    font-size: 36px;
+    margin: 0;
+  }
+
+  p {
+    font-size: 10px;
+    margin-top: 5px;
+    color: #f8f0f0;
+  }
+}
+
+.textOpt {
+  flex: 1;
+  padding-right: 10px;
+}
+
+.buttonOpt {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.button {
+  background: #ffffff;
+  color: #2d2d35;
+  font-size: 12px;
+  padding: 8px 10px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s ease;
+
+  svg {
+    font-size: 1.2rem;
+  }
+
+  &:hover {
+    background: #0056b3;
+  }
+}
